@@ -1,0 +1,4 @@
+# Files distributed as Release assets (over GitHub's 100 MB git file limit).
+# Place them in files/ after downloading from this repository's Releases.
+83f2e83d20c6021410727c5d8a4fdb6f3caa9d5605a0515297df0d8993f589fd  files/GoogleMessages.apk
+7ee3a05f685554789fa20a5bffd6e0de695a925ca67e96b01d79b7c96a3a43b7  files/NekoBrowser.apk
